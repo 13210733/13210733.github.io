@@ -1,0 +1,46 @@
+.hero{
+    width: 300px;
+    height: 300px;
+    background-color: blueviolet;
+    border: 10px solid violet;
+    /* bd 字型尺寸 線條樣式 顏色 */
+     /* border-width: 10px;
+    border-color: #000;
+    border-style: solid ; */
+    /* 冒號刪掉重打選項會再跳出來 */
+    /* none和hidden都看不見 */
+    /* border-radius: 50%; */
+    /* 圓角 */
+    /* padding: 30px 60px 90px 120px;  */
+    /* 一個尺寸=上下左右 兩個尺寸=上下 左右 三個尺寸=上 左右 下 四個尺寸=上 右 下 左 */
+    margin-top: 100px;
+    padding: 50px;
+    border: 10px solid #000;
+    font-size: 60px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+h1{
+    font-style: 60px;
+    font-family: sans-serif;
+    border-left: 8px solid violet;
+    padding-left: 2%;
+}
+
+.button{
+    display: inline-block;
+    font-size: 10px;
+    font-family: sans-serif;
+    color: aliceblue;
+    text-decoration: none;
+    width: 100px;
+    height: 20px;
+    background-color: blueviolet;
+    text-align: center;
+    /* tac */
+    padding-top: 5px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
